@@ -143,7 +143,7 @@ select{font:600 16px var(--fr);padding:10px;border-radius:12px;border:2px solid 
 
 <script>
 {
-const WORDS={"1":[["CAT","1f431"],["DOG","1f436"],["SUN","2600"],["BUS","1f68c"],["PIG","1f437"],["COW","1f42e"],["HAT","1f3a9"],["BED","1f6cf"],["EGG","1f95a"],["FOX","1f98a"],["BEE","1f41d"],["ANT","1f41c"],["OWL","1f989"],["KEY","1f511"],["BOX","1f4e6"],["CAR","1f697"],["BAT","1f987"],["HEN","1f414"],["PEN","1f58a"],["BAG","1f45c"],["WEB","1f578"],["ICE","1f9ca"],["PIE","1f967"],["VAN","1f690"],["YAK","1f403"],["CUP","1f964"]],"2":[["FISH","1f41f"],["FROG","1f438"],["DUCK","1f986"],["BEAR","1f43b"],["CAKE","1f382"],["BOOK","1f4d6"],["BALL","26bd"],["TREE","1f333"],["STAR","2b50"],["MOON","1f319"],["SHIP","1f6a2"],["BIKE","1f6b2"],["LION","1f981"],["MILK","1f95b"],["DOOR","1f6aa"],["CRAB","1f980"],["KITE","1fa81"],["BELL","1f514"],["BIRD","1f426"],["CORN","1f33d"],["GIFT","1f381"],["BOAT","26f5"],["WOLF","1f43a"],["SOCK","1f9e6"],["DRUM","1f941"],["FIRE","1f525"],["SNOW","2744"],["BOOT","1f462"]],"3":[["APPLE","1f34e"],["HORSE","1f434"],["TIGER","1f42f"],["ZEBRA","1f993"],["TRAIN","1f686"],["HOUSE","1f3e0"],["SNAKE","1f40d"],["PIZZA","1f355"],["CLOCK","23f0"],["HEART","2764"],["MOUSE","1f42d"],["SHEEP","1f411"],["ROBOT","1f916"],["WHALE","1f40b"],["CAMEL","1f42b"],["SHARK","1f988"],["BREAD","1f35e"],["CHAIR","1fa91"],["LEMON","1f34b"],["TRUCK","1f69a"],["PANDA","1f43c"],["GHOST","1f47b"],["CLOUD","2601"],["ROCKET","1f680"],["RABBIT","1f430"],["MONKEY","1f412"],["BANANA","1f34c"],["TURTLE","1f422"],["CASTLE","1f3f0"],["PENCIL","270f"],["DRAGON","1f409"],["FLOWER","1f338"],["CARROT","1f955"],["PARROT","1f99c"],["TOMATO","1f345"],["COOKIE","1f36a"],["GUITAR","1f3b8"],["GRAPES","1f347"]]};
+const WORDS={"1":[["CAT","1f431","C:k A:a T:t"],["DOG","1f436","D:d O:o G:g"],["SUN","2600","S:s U:u N:n"],["BUS","1f68c","B:b U:u S:s"],["PIG","1f437","P:p I:i G:g"],["COW","1f42e","C:k OW:ow"],["HAT","1f3a9","H:h A:a T:t"],["BED","1f6cf","B:b E:e D:d"],["EGG","1f95a","E:e GG:g"],["FOX","1f98a","F:f O:o X:x"],["BEE","1f41d","B:b EE:ee"],["ANT","1f41c","A:a N:n T:t"],["OWL","1f989","OW:ow L:l"],["KEY","1f511","K:k EY:ee"],["BOX","1f4e6","B:b O:o X:x"],["CAR","1f697","C:k AR:ar"],["BAT","1f987","B:b A:a T:t"],["HEN","1f414","H:h E:e N:n"],["PEN","1f58a","P:p E:e N:n"],["BAG","1f45c","B:b A:a G:g"],["WEB","1f578","W:w E:e B:b"],["ICE","1f9ca","I:eye C:s E:_"],["PIE","1f967","P:p IE:eye"],["VAN","1f690","V:v A:a N:n"],["YAK","1f403","Y:y A:a K:k"],["CUP","1f964","C:k U:u P:p"]],"2":[["FISH","1f41f","F:f I:i SH:sh"],["FROG","1f438","F:f R:r O:o G:g"],["DUCK","1f986","D:d U:u CK:k"],["BEAR","1f43b","B:b EAR:air"],["CAKE","1f382","C:k A:ay K:k E:_"],["BOOK","1f4d6","B:b OO:uu K:k"],["BALL","26bd","B:b A:aw LL:l"],["TREE","1f333","T:t R:r EE:ee"],["STAR","2b50","S:s T:t AR:ar"],["MOON","1f319","M:m OO:oo N:n"],["SHIP","1f6a2","SH:sh I:i P:p"],["BIKE","1f6b2","B:b I:eye K:k E:_"],["LION","1f981","L:l I:eye O:uh N:n"],["MILK","1f95b","M:m I:i L:l K:k"],["DOOR","1f6aa","D:d OOR:or"],["CRAB","1f980","C:k R:r A:a B:b"],["KITE","1fa81","K:k I:eye T:t E:_"],["BELL","1f514","B:b E:e LL:l"],["BIRD","1f426","B:b IR:er D:d"],["CORN","1f33d","C:k OR:or N:n"],["GIFT","1f381","G:g I:i F:f T:t"],["BOAT","26f5","B:b OA:oh T:t"],["WOLF","1f43a","W:w O:uu L:l F:f"],["SOCK","1f9e6","S:s O:o CK:k"],["DRUM","1f941","D:d R:r U:u M:m"],["FIRE","1f525","F:f I:eye RE:er"],["SNOW","2744","S:s N:n OW:oh"],["BOOT","1f462","B:b OO:oo T:t"]],"3":[["APPLE","1f34e","A:a PP:p LE:ul"],["HORSE","1f434","H:h OR:or S:s E:_"],["TIGER","1f42f","T:t I:eye G:g ER:er"],["ZEBRA","1f993","Z:z E:ee B:b R:r A:uh"],["TRAIN","1f686","T:t R:r AI:ay N:n"],["HOUSE","1f3e0","H:h OU:ow S:s E:_"],["SNAKE","1f40d","S:s N:n A:ay K:k E:_"],["PIZZA","1f355","P:p I:ee ZZ:ts A:uh"],["CLOCK","23f0","C:k L:l O:o CK:k"],["HEART","2764","H:h EAR:ar T:t"],["MOUSE","1f42d","M:m OU:ow S:s E:_"],["SHEEP","1f411","SH:sh EE:ee P:p"],["ROBOT","1f916","R:r O:oh B:b O:o T:t"],["WHALE","1f40b","WH:w A:ay L:l E:_"],["CAMEL","1f42b","C:k A:a M:m E:uh L:l"],["SHARK","1f988","SH:sh AR:ar K:k"],["BREAD","1f35e","B:b R:r EA:e D:d"],["CHAIR","1fa91","CH:ch AIR:air"],["LEMON","1f34b","L:l E:e M:m O:uh N:n"],["TRUCK","1f69a","T:t R:r U:u CK:k"],["PANDA","1f43c","P:p A:a N:n D:d A:uh"],["GHOST","1f47b","GH:g O:oh S:s T:t"],["CLOUD","2601","C:k L:l OU:ow D:d"],["ROCKET","1f680","R:r O:o CK:k E:i T:t"],["RABBIT","1f430","R:r A:a BB:b I:i T:t"],["MONKEY","1f412","M:m O:u N:n K:k EY:ee"],["BANANA","1f34c","B:b A:uh N:n A:a N:n A:uh"],["TURTLE","1f422","T:t UR:er T:t LE:ul"],["CASTLE","1f3f0","C:k A:a S:s T:_ LE:ul"],["PENCIL","270f","P:p E:e N:n C:s I:i L:l"],["DRAGON","1f409","D:d R:r A:a G:g O:uh N:n"],["FLOWER","1f338","F:f L:l OW:ow ER:er"],["CARROT","1f955","C:k A:a RR:r O:uh T:t"],["PARROT","1f99c","P:p A:a RR:r O:uh T:t"],["TOMATO","1f345","T:t O:uh M:m A:ay T:t O:oh"],["COOKIE","1f36a","C:k OO:uu K:k IE:ee"],["GUITAR","1f3b8","G:g U:_ I:i T:t AR:ar"],["GRAPES","1f347","G:g R:r A:ay P:p E:_ S:s"]]};
 const CDN='https://cdn.jsdelivr.net/npm/@twemoji/svg@15.0.0/';
 const src=c=>(window.IMGS&&IMGS[c])||CDN+c+'.svg';
 const $=id=>document.getElementById(id);
@@ -152,7 +152,7 @@ const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[
 
 /* saved settings */
 const KEY='spellIt.v1';
-let save={stars:0,music:true,sfx:true,lower:false,voice:'',rate:.85};
+let save={stars:0,music:true,sfx:true,lower:false,voice:'',rate:.85,phon:true};
 try{Object.assign(save,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
 const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(save))}catch(e){}};
 const disp=l=>save.lower?l.toLowerCase():l;
@@ -166,7 +166,13 @@ function loadVoices(){try{voices=speechSynthesis.getVoices().filter(v=>/^en[-_]/
   if(!voice)voice=voices.find(v=>/en[-_]US/i.test(v.lang)&&v.localService)||voices.find(v=>/en[-_](US|GB|AU)/i.test(v.lang))||voices[0]||null}
 try{loadVoices();speechSynthesis.onvoiceschanged=loadVoices}catch(e){}
 function say(t,onend){try{const s=speechSynthesis;s.cancel();const u=new SpeechSynthesisUtterance(t);if(voice){u.voice=voice;u.lang=voice.lang}else u.lang='en-US';u.rate=save.rate;u.pitch=1;if(onend)u.onend=onend;s.speak(u)}catch(e){}}
-const sayLetter=l=>say(l.toUpperCase()==='A'?'A.':l.toUpperCase());
+const sayName=l=>say(l.toUpperCase()==='A'?'A.':l.toUpperCase());
+const SND={b:'buh',k:'kuh',d:'duh',f:'fuh',g:'guh',h:'huh',j:'juh',l:'luh',m:'mmm',n:'nuh',p:'puh',r:'ruh',s:'sss',t:'tuh',v:'vuh',w:'wuh',x:'ks',y:'yuh',z:'zuh',kw:'kwuh',ts:'tsuh',
+ a:'ah',e:'eh',i:'ih',o:'aw',u:'uh',ay:'ay',ee:'ee',eye:'eye',oh:'oh',oo:'oo',uu:'oo',aw:'aw',ow:'ow',or:'or',ar:'are',er:'er',air:'air',sh:'shh',ch:'chuh',ul:'ull',uh:'uh',_:'silent'};
+const DEF={A:'a',B:'b',C:'k',D:'d',E:'e',F:'f',G:'g',H:'h',I:'i',J:'j',K:'k',L:'l',M:'m',N:'n',O:'o',P:'p',Q:'kw',R:'r',S:'s',T:'t',U:'u',V:'v',W:'w',X:'x',Y:'y',Z:'z'};
+const sayTile=t=>{if(!save.phon)return sayName(t.l);say(t.s==='_'?'Shh! This letter is silent here.':SND[t.s]||SND[DEF[t.l]])};
+const chunks=str=>str.split(' ').map(c=>c.split(':'));
+const soundOut=()=>chunks(W.ph).filter(c=>c[1]!=='_').map(c=>SND[c[1]]).join('... ');
 
 /* ---------- audio: sfx + music ---------- */
 let ac=null,musicGain=null,fxGain=null;
@@ -185,7 +191,7 @@ const CH=[[48,52,55],[45,48,52],[41,45,48],[43,47,50]];
 const MEL=[[72,76,79,76,81,79,76,0],[72,76,81,76,79,76,72,0],[77,76,74,72,74,76,77,0],[79,0,74,79,77,76,74,0],
            [72,76,79,76,81,79,84,0],[81,79,76,72,76,79,81,0],[77,76,74,72,74,72,69,0],[74,76,74,71,72,0,0,0]];
 const STEP=60/116/2;let seqT=0,seqI=0,timer=0;
-function tick(){if(!ac)return;if(seqT<ac.currentTime-.05)seqT=ac.currentTime+.05;while(seqT<ac.currentTime+.25){const bar=Math.floor(seqI/8)%8,s=seqI%8,ch=CH[bar%4],t=seqT;
+function tick(){if(!ac)return;while(seqT<ac.currentTime+.25){const bar=Math.floor(seqI/8)%8,s=seqI%8,ch=CH[bar%4],t=seqT;
    if(s%2===0)note(mf(ch[0]-(s%4?0:12)+12),t,STEP*1.8,'triangle',.22,musicGain);
    note(mf(ch[(s%3)]+24),t,STEP*.9,'sine',.05,musicGain);
    const m=MEL[bar][s];if(m)note(mf(m),t,STEP*1.6,'square',.045,musicGain,1800);
@@ -213,18 +219,18 @@ const PRAISE=['Great job!','Awesome!','You did it!','Super speller!','Amazing!',
 let R=null,W=null;
 
 function start(lv){R={lv,list:shuffle([...WORDS[lv]]).slice(0,10),n:0,score:0,got:[]};show('play');music();nextWord()}
-function nextWord(){const [w,c]=R.list[R.n];
+function nextWord(){const [w,c,ph]=R.list[R.n];const ls=[];chunks(ph).forEach(([g,k])=>[...g].forEach(()=>ls.push(k)));
   const extra=R.lv===1?3:R.lv===2?4:Math.max(3,10-w.length+2);
   const pool=ABC.split('').filter(l=>!w.includes(l)),d=[];
   while(d.length<extra){let l=null;if(R.lv>1&&Math.random()<.5){const lk=(LOOK[pick([...w])]||'').split('').filter(x=>!w.includes(x)&&!d.includes(x));if(lk.length)l=pick(lk)}if(!l)l=pick(pool.filter(x=>!d.includes(x)));d.push(l)}
-  const tiles=shuffle([...w,...d]).map(l=>({l,used:false}));
+  const tiles=shuffle([...[...w].map((l,i)=>({l,s:ls[i],used:false})),...d.map(l=>({l,s:DEF[l],used:false}))]);
   let ci=rnd(COLORS.length);tiles.forEach(t=>{t.c=COLORS[ci++%COLORS.length]});
-  W={w,c,tiles,slots:Array(w.length).fill(null),lock:Array(w.length).fill(false),mistakes:0,hints:0,done:false};
+  W={w,c,ph,tiles,slots:Array(w.length).fill(null),lock:Array(w.length).fill(false),mistakes:0,hints:0,done:false};
   $('play').classList.remove('done');
   const img=$('picImg');img.src=src(c);img.classList.remove('pop');void img.offsetWidth;img.classList.add('pop');img.alt='';
   $('progBar').style.width=(R.n/R.list.length*100)+'%';$('pScore').textContent=R.score;
   $('tray').style.gridTemplateColumns=`repeat(${tiles.length>8?5:4},minmax(0,1fr))`;
-  render();setTimeout(()=>say('Spell '+w.toLowerCase()),350)}
+  render();setTimeout(()=>say('Spell '+w.toLowerCase()+(save.phon?'. '+soundOut()+'... '+w.toLowerCase():'')),350)}
 
 function render(){
   const cur=W.slots.findIndex((s,i)=>s===null&&!W.lock[i]);
@@ -232,7 +238,7 @@ function render(){
   $('tray').innerHTML=W.tiles.map((t,i)=>`<div class="tile ${t.used?'used':''}" style="--tc:${t.c[0]};--ts:${t.c[1]}"><button class="let" data-t="${i}" aria-label="Choose ${t.l}">${disp(t.l)}</button><button class="spk" data-k="${i}" aria-label="Hear ${t.l}"><svg><use href="#i-spk"/></svg></button></div>`).join('')}
 
 $('tray').onclick=e=>{audio();const k=e.target.closest('[data-k]');
-  if(k){const t=W.tiles[+k.dataset.k];k.classList.add('talk');setTimeout(()=>k.classList.remove('talk'),500);sayLetter(t.l);return}
+  if(k){const t=W.tiles[+k.dataset.k];k.classList.add('talk');setTimeout(()=>k.classList.remove('talk'),500);sayTile(t);return}
   const b=e.target.closest('[data-t]');if(!b||W.done)return;const i=+b.dataset.t,t=W.tiles[i];if(t.used)return;
   const s=W.slots.findIndex((x,j)=>x===null&&!W.lock[j]);if(s<0)return;
   W.slots[s]=i;t.used=true;sfx('pop');render();
@@ -247,10 +253,10 @@ $('hintBtn').onclick=()=>{if(W.done)return;const i=W.lock.findIndex(x=>!x);if(i<
   if(W.slots[i]!==null){W.tiles[W.slots[i]].used=false;W.slots[i]=null}
   let ti=W.tiles.findIndex(t=>!t.used&&t.l===W.w[i]);
   if(ti<0){const j=W.slots.findIndex((s,k)=>s!==null&&!W.lock[k]&&W.tiles[s].l===W.w[i]);ti=W.slots[j];W.slots[j]=null}
-  W.slots[i]=ti;W.tiles[ti].used=true;W.lock[i]=true;W.hints++;sayLetter(W.w[i]);sfx('star');render();
+  W.slots[i]=ti;W.tiles[ti].used=true;W.lock[i]=true;W.hints++;sayTile(W.tiles[ti]);sfx('star');render();
   if(W.slots.every(x=>x!==null))setTimeout(check,450)};
 
-$('hearWord').onclick=()=>{audio();say(W.w.toLowerCase())};
+$('hearWord').onclick=()=>{audio();say(save.phon?W.w.toLowerCase()+'. '+soundOut()+'... '+W.w.toLowerCase():W.w.toLowerCase())};
 
 function check(){const bad=[];W.w.split('').forEach((l,i)=>{if(W.tiles[W.slots[i]].l===l)W.lock[i]=true;else bad.push(i)});
   if(!bad.length)return win();
@@ -261,7 +267,7 @@ function check(){const bad=[];W.w.split('').forEach((l,i)=>{if(W.tiles[W.slots[i
 function win(){W.done=true;const stars=Math.max(1,3-W.mistakes-W.hints);R.score+=stars;R.got.push(stars);save.stars+=stars;store();
   $('pScore').textContent=R.score;render();$('play').classList.add('done');sfx('win');confetti();
   const p=pick(PRAISE);praise(p);
-  say(W.w.split('').join(', ')+'. '+W.w.toLowerCase()+'! '+p);
+  say((save.phon?soundOut():W.w.split('').join(', '))+'... '+W.w.toLowerCase()+'! '+p);
   $('progBar').style.width=((R.n+1)/R.list.length*100)+'%';
   $('next').innerHTML=R.n+1>=R.list.length?'See my stars ★':'Next ▶'}
 
@@ -282,19 +288,21 @@ function settings(){const opts=voices.map(v=>`<option value="${v.voiceURI.replac
   <p class="note">Voices come from the device. On iPhone you can download nicer ones in Settings › Accessibility › Spoken Content › Voices.</p></div>
   <div class="row"><span>Music</span><button class="tog ${save.music?'on':''}" data-a="music">${save.music?'On':'Off'}</button></div>
   <div class="row"><span>Sounds</span><button class="tog ${save.sfx?'on':''}" data-a="sfx">${save.sfx?'On':'Off'}</button></div>
+  <div class="row"><span>Speaker says</span><button class="tog on" data-a="phon">${save.phon?'Sounds (buh)':'Names (bee)'}</button></div>
   <div class="row"><span>Letters</span><button class="tog on" data-a="case">${save.lower?'abc':'ABC'}</button></div>
   <button class="big" data-a="close">Done</button>
   <p class="note">Pictures: Twemoji by Twitter, CC BY 4.0</p>`);
-  const vs=$('vSel');if(vs)vs.onchange=()=>{voice=voices.find(v=>v.voiceURI===vs.value)||voice;save.voice=vs.value;store();say('Hello! Let us spell cat. C, A, T.')};
+  const vs=$('vSel');if(vs)vs.onchange=()=>{voice=voices.find(v=>v.voiceURI===vs.value)||voice;save.voice=vs.value;store();say(save.phon?'Hello! Let us spell cat. kuh... ah... tuh... cat!':'Hello! Let us spell cat. C, A, T.')};
   $('rSel').onchange=e=>{save.rate=+e.target.value;store()}}
 $('hSet').onclick=()=>{audio();settings()};
 
 function modal(h){$('card').innerHTML=h;$('modal').classList.add('on')}
 $('modal').onclick=e=>{const a=e.target.closest('[data-a]');if(!a)return;const k=a.dataset.a;
-  if(k==='test')return say('Hello! Let us spell cat. C, A, T.');
+  if(k==='test')return say(save.phon?'Hello! Let us spell cat. kuh... ah... tuh... cat!':'Hello! Let us spell cat. C, A, T.');
   if(k==='music'){toggleMusic();return settings()}
   if(k==='sfx'){save.sfx=!save.sfx;store();return settings()}
   if(k==='case'){save.lower=!save.lower;store();return settings()}
+  if(k==='phon'){save.phon=!save.phon;store();say(save.phon?'buh':'B');return settings()}
   $('modal').classList.remove('on');
   if(k==='again')start(R.lv);else if(k==='home')home()};
 
