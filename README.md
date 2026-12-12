@@ -1,3 +1,5 @@
-# Letter Miner
+# Spell It!
 
-A blocky mining game for learning letters and spelling words. Play it at https://xxxfnbb.github.io/letter-miner/ and use Add to Home Screen to install it.
+A picture spelling game for kids. Play at https://xxxfnbb.github.io/letter-miner/ and use Add to Home Screen to install it.
+
+Pictures: Twemoji (CC BY 4.0).
